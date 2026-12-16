@@ -28,4 +28,7 @@
 </form>
 <button class="btn alt copy" type="button" data-copy="rs.devara@outlook.com">Copy email</button><a class="btn alt" href="https://www.linkedin.com/in/rsdevara" target="_blank" rel="noopener">LinkedIn</a><a class="btn alt" href="https://www.salesforce.com/trailblazer/rsdevara" target="_blank" rel="noopener">Trailhead</a></footer>
 <script src="script.js"></script>
-</body></html>
+<script>
+// Clear the form once the message has been handed to the new tab
+document.querySelector('.cf').addEventListener('submit', e => setTimeout(() => e.target.reset(), 100));
+</script></body></html>
