@@ -1,1 +1,1 @@
-# https-rajendradevara.github.io.
+# rajendradevara.github.io.
